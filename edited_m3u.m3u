@@ -118,6 +118,8 @@ https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
 https://cdn.pishow.tv/ott/live/1469/master.m3u8
 #Local
 #EXTM3U
+#EXTINF:-1 tvg-id="Kerala today" tvg-name-ml="" tvg-logo="https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ" tvg-region="Unknown" group-title="Local",Kerala today
+https://live.skystream.in/live/krlatoday/index.m3u8
 #EXTINF:-1 tvg-id="NVision" tvg-name-ml="" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png" tvg-region="Palakkad" group-title="Local",N Vision
 https://ipcloud.live/nvision/nvisionhd/index.m3u8
 #EXTINF:-1 tvg-id="NVisionMusic" tvg-name-ml="" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739890605_WhatsApp_Image_2025-02-18_at_8.25.19_PM-removebg-preview.png" tvg-region="Palakkad" group-title="Local",N Vision Music
@@ -216,6 +218,12 @@ https://cdn.pishow.tv/ott/live/271/master.m3u8
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="NorthEast Live.in@SD"tvg-logo="https://dtil.tmsimg.com/assets/s143633_ld_h15_aa.png?lock=720x540" group-title="Indian English News",NorthEast Live
 https://cdn.pishow.tv/ott/live/10015/master.m3u8
+
+#Sabha TV
+#EXTINF:-1 tvg-id="Sansad TV 1"tvg-logo="https://dtil.tmsimg.com/assets/s143760_ld_h15_aa.png?lock=720x540" group-title="Sabha TV",Sansad TV 1
+https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
+#EXTINF:-1 tvg-id="Sansad TV 2"tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" group-title="Sabha TV",Sansad TV 2
+https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
 
 #Hindi News
 #EXTINF:-1 tvg-id="Aaj Tak" tvg-logo="" group-title="Hindi News",Aaj Tak
