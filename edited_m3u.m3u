@@ -63,10 +63,10 @@ http://tv.cloudcdn.me:80/live.ts?channelId=43473&uid=13298&deviceMac=00:1A:79:31
 #EXTINF:-1 tvg-id="AmritaTV.in@SD" tvg-name="AmritaTV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lc41SLmKKTgccE82ZXf7Gd-4_vJGEZHJ2y7qA5iIcq3Rs=s160-c-k-c0x00ffffff-no-rj" group-title="Malayalam",Amrita TV
 https://ddash74r36xqp.cloudfront.net/master.m3u8
 https://cdn.pishow.tv/ott/live/225/master.m3u8
-#EXTINF:-1 tvg-id="KairaliTV.in@SD" tvg-name="Kairali TV" tvg-logo= "https://dtil.tmsimg.com/assets/s143247_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Kairali TV
+#EXTINF:-1 tvg-id="KairaliTV.in@SD" tvg-name="Kairali TV" tvg-logo= "https://jiotvimages.cdn.jio.com/dare_images/images/Kairali_TV.png?width=200" group-title="Malayalam",Kairali TV
 https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
 http://tv.cloudcdn.me:80/live.ts?channelId=43476&uid=13298&deviceMac=00:1A:79:31:34:0E
-#EXTINF:-1 tvg-id="KairaliArabia.in@SD" tvg-name="Kairali Arabia" tvg-logo= "https://imgur.com/BBEfplL" group-title="Malayalam",Kairali Arabia (576p)
+#EXTINF:-1 tvg-id="KairaliArabia.in@SD" tvg-name="Kairali Arabia" tvg-logo= "https://i.imgur.com/BBEfplL.png" group-title="Malayalam",Kairali Arabia (576p)
 https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8
 #EXTINF:-1 tvg-id="Kappa TV" tvg-logo="https://i.imgur.com/El5Xw0n.jpeg" group-title="Malayalam",Kappa TV
 http://tv.cloudcdn.me:80/live.ts?channelId=43477&uid=13298&deviceMac=00:1A:79:31:34:0E
