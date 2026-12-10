@@ -83,7 +83,8 @@ http://tv.cloudcdn.me:80/live.ts?channelId=43475&uid=13298&deviceMac=00:1A:79:31
 #EXTINF:-1 tvg-id="Nick malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/80f0eff6af7183a372a5ba4622e6cc95.png" group-title="Malayalam",Nick malayalam
 http://tv.cloudcdn.me:80/live.ts?channelId=89980&uid=13298&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1 tvg-id="DarshanaTV.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Darshana TV (576p)
-https://mumt04.tangotv.in/m18aqlK4DARSHANATV/index.m3u
+# https://mumt04.tangotv.in/m18aqlK4DARSHANATV/index.m3u
+https://yuppparoriglin.akamaized.net/181224/smil:darshanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="Raj News Malayalam.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143711_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Raj News Malayalam
 https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8
 #EXTINF:-1 tvg-id="Raj Music Malayalam.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143706_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Raj Music Malayalam
@@ -231,6 +232,9 @@ https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
 https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
 #EXTINF:-1 tvg-id="Sabha TV 2"tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.FjHw28teYYJWuQK5WHFvCgHaEK%3Fpid%3DApi&f=1&ipt=8afa62d433e8bfa3f571cbf853ff35ac806a1f020d0826935f06696ec19a2501&ipo=images" group-title="Sabha TV",Sabha TV
 http://103.251.43.36/hls/test.m3u8
+#EXTINF:-1 tvg-id="K Sabha TV 2"tvg-logo="https://pngspot.com/preview/government-of-karnataka-3085554.png" group-title="Sabha TV",Karnataka Sabha TV
+https://playhls.media.nic.in/live/karcouncil/index.m3u8
+
 
 #Hindi News
 #EXTINF:-1 tvg-id="Aaj Tak" tvg-logo="" group-title="Hindi News",Aaj Tak
