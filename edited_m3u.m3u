@@ -229,6 +229,8 @@ https://cdn.pishow.tv/ott/live/10015/master.m3u8
 https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
 #EXTINF:-1 tvg-id="Sansad TV 2"tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" group-title="Sabha TV",Sansad TV 2
 https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
+#EXTINF:-1 tvg-id="Sabha TV 2"tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.FjHw28teYYJWuQK5WHFvCgHaEK%3Fpid%3DApi&f=1&ipt=8afa62d433e8bfa3f571cbf853ff35ac806a1f020d0826935f06696ec19a2501&ipo=images" group-title="Sabha TV",Sabha TV
+http://103.251.43.36/hls/test.m3u8
 
 #Hindi News
 #EXTINF:-1 tvg-id="Aaj Tak" tvg-logo="" group-title="Hindi News",Aaj Tak
