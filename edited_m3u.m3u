@@ -483,10 +483,8 @@ https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
 https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8
 #EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV" tvg-logo="https://yt3.ggpht.com/MYY8qsepbnvmjPstaoFTAtCTjOjWbcsOD1CJuSKH9nkSyP_5tKYxwG-TJQrDRsKvtHIO_R0quQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Tami News",Malai Murasu TV
 https://amg17783-amg17783c1-amgplt0173.playout.now3.amagi.tv/playlist/amg17783-amg17783c1-amgplt0173/playlist.m3u8
-#EXTINF:-1 tvg-id="English NewsJ.in@SD" tvg-name="English News J" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m-IRcF_E93ARycinoBvNoPC_xjo8iVtB3xGOZvx6GgsQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Tami News",News J
+#EXTINF:-1 tvg-id="NewsJ.in@SD" tvg-name="News J" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m-IRcF_E93ARycinoBvNoPC_xjo8iVtB3xGOZvx6GgsQ=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Tami News",News J
 https://cdn-3.pishow.tv/live/1279/master.m3u8
-#EXTINF:-1 tvg-id="DDTamil.in@SD" tvg-name="DD TamilV" tvg-logo="https://yt3.ggpht.com/gOPDl0p0Ssungy3AfKG9MNHeW1QEwRmoFw0_dwDsUulDPE5Hv9nicA3MCjYyzYInzw8kbd5C=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Tami News",DD Tamil
-https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
 #EXTINF:-1 tvg-id="SathiyamTV.in@SD" tvg-name="Sathiyam" tvg-logo="https://dtil.tmsimg.com/assets/s143765_ld_h15_aa.png?lock=720x540" group-title="Tami News",Sathiyam TV (576p)
 https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8
 
@@ -507,61 +505,77 @@ https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://galaxyott.live/hls/sanaplus.m3u8
 
 # Doordarshan
-#EXTINF:-1 tvg-id="Gyandarshan.in@SD" tvg-name="Gyandarshan" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan" tvg-name="Tunes6" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",Gyandarshan
-https://cdn-6.pishow.tv/live/14/master.m3u8
-#EXTINF:-1 tvg-id="DDArunPrabha.in@SD" tvg-name="Gyandarshan" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Arun Prabha (360p)
+#EXTINF:-1 tvg-id="Gyandarshan.in@SD" tvg-name="Gyandarshan" tvg-logo="https://dtil.tmsimg.com/assets/s143100_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",Gyandarshan
+https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
+#EXTINF:-1 tvg-id="UGC CEC.in@SD" tvg-name="UGC CEC" tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg"   group-title="Doordarshan",UGC CEC Vyaas
+https://playhls.media.nic.in/live/vyas/index.m3u8
+#EXTINF:-1 tvg-id="DDTamil.in@SD" tvg-name="DD Tamil" tvg-logo="https://yt3.ggpht.com/gOPDl0p0Ssungy3AfKG9MNHeW1QEwRmoFw0_dwDsUulDPE5Hv9nicA3MCjYyzYInzw8kbd5C=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Tami News",DD Tamil
+https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
+#EXTINF:-1 tvg-id="DDRajasthan.in@SD"  tvg-name="DDRajasthan" tvg-logo="https://i.imgur.com/t8KCi4L.png"   group-title="Doordarshan",DD Rajasthan (504p)
+https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8
+#EXTINF:-1 tvg-id="DDPunjabi.in@SD" tvg-name="DDPunjabi" tvg-logo="https://dtil.tmsimg.com/assets/s142800_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Punjabi (504p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8
+#EXTINF:-1 tvg-id="DDMizoram.in@SD" tvg-name="DDMizoram" tvg-logo= "https://i.imgur.com/I5zT1DG.png"  group-title="Doordarshan",DD Mizoram (504p)
+https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
+#EXTINF:-1 tvg-id="DDKashir.in@SD" tvg-name="DDKashir" tvg-logo= "https://dtil.tmsimg.com/assets/s142788_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Kashir (504p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
+#EXTINF:-1 tvg-id="DDJharkhand.in@SD" tvg-name="DDJharkhand" tvg-logo= "https://dtil.tmsimg.com/assets/s142787_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Jharkhand (504p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
+#EXTINF:-1 tvg-id="DDBangla.in@SD"tvg-name="DDBangla" tvg-logo= "https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan" ,DD Bangla (504p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
+#EXTINF:-1 tvg-id="DDArunPrabha.in@SD" tvg-name="DDArunPrabha" tvg-logo= "https://dtil.tmsimg.com/assets/s142776_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Arun Prabha (360p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
-#EXTINF:-1 tvg-id="DDAssam.in@SD" tvg-name="DDAssam" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Assam
+#EXTINF:-1 tvg-id="DDAssam.in@SD" tvg-name="DDAssam" tvg-logo= "https://dtil.tmsimg.com/assets/s142777_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Assam
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
-#EXTINF:-1 tvg-id="DDBharati.in@SD" tvg-name="DDBharati" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Bharati
-https://cdn-1.pishow.tv/live/10/master.m3u8
-#EXTINF:-1 tvg-id="DDBihar.in@SD" tvg-name="DDBihar" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Bihar
-https://cdn-4.pishow.tv/live/35/master.m3u8
-#EXTINF:-1 tvg-id="DDChhattisgarh.in@SD" tvg-name="DDChhattisgarh" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Chhattisgarh
-https://cdn-1.pishow.tv/live/15/master.m3u8
-#EXTINF:-1 tvg-id="DDGirnar.in@SD" tvg-name="DDChhattisgarh" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Girnar
+#EXTINF:-1 tvg-id="DDBharati.in@SD" tvg-name="DDBharati" tvg-logo= "https://dtil.tmsimg.com/assets/s142779_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Bharati
+https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8
+#EXTINF:-1 tvg-id="DDBihar.in@SD" tvg-name="DDBihar" tvg-logo= "https://dtil.tmsimg.com/assets/s142780_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Bihar
+https://d2lk5u59tns74c.cloudfront.net/out/v1/380b0765f87741a4812bc952ec6fbf21/index.m3u8
+#EXTINF:-1 tvg-id="DDChhattisgarh.in@SD" tvg-name="DDChhattisgarh" tvg-logo= "https://i.imgur.com/zBg6Iuv.png"  group-title="Doordarshan",DD Chhattisgarh
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/5078083881bc489ea14f4c85e7abe4d6/index.m3u8
+#EXTINF:-1 tvg-id="DDGirnar.in@SD" tvg-name="DDGirnar" tvg-logo= "https://dtil.tmsimg.com/assets/s142782_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Girnar
 https://d2lk5u59tns74c.cloudfront.net/out/v1/558fdb9aebb54bb5bbbf0ced03686148/index.m3u8
-#EXTINF:-1 tvg-id="DDGoa.in@SD" tvg-name="DDGoa" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Goa
+#EXTINF:-1 tvg-id="DDGoa.in@SD" tvg-name="DDGoa" tvg-logo= "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Goa-Logo_2000_X_1125_Transpharent.png"  group-title="Doordarshan",DD Goa
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e5b9db1cc184406bb97159da2f120f91/index.m3u8
-#EXTINF:-1 tvg-id="DDHaryana.in@SD" tvg-name="DDHaryana" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Haryana
+#EXTINF:-1 tvg-id="DDHaryana.in@SD" tvg-name="DDHaryana" tvg-logo= "https://i.imgur.com/1T92u0F.jpeg"  group-title="Doordarshan",DD Haryana
 https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
-#EXTINF:-1 tvg-id="DDHimachalPradesh.in@SD" tvg-name="DDHimachalPradesh" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Himachal Pradesh
+#EXTINF:-1 tvg-id="DDHimachalPradesh.in@SD" tvg-name="DDHimachalPradesh" tvg-logo= "https://dtil.tmsimg.com/assets/s142785_ld_h9_aa.png?lock=720x540"  group-title="Doordarshan",DD Himachal Pradesh
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
-#EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-name="DDIndia" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD India
+#EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-name="DDIndia" tvg-logo= "https://dtil.tmsimg.com/assets/s158251_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD India
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
-#EXTINF:-1 tvg-id="DDKisan.in@SD" tvg-name="DDKisan" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Kisan
-https://cdn-6.pishow.tv/live/9/master.m3u8
-#EXTINF:-1 tvg-id="DDMadhyaPradesh.in@SD" tvg-name="DDMadhyaPradesh" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Madhya Pradesh
-https://cdn-1.pishow.tv/live/31/master.m3u8
-#EXTINF:-1 tvg-id="DDManipur.in@SD" tvg-name="DDManipur" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Manipur
+#EXTINF:-1 tvg-id="DDKisan.in@SD" tvg-name="DDKisan" tvg-logo= "https://dtil.tmsimg.com/assets/s142789_ld_h9_aa.png?lock=720x540"  group-title="Doordarshan",DD Kisan
+https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/index.m3u8
+#EXTINF:-1 tvg-id="DDMadhyaPradesh.in@SD" tvg-name="DDMadhyaPradesh" tvg-logo= "https://dtil.tmsimg.com/assets/s142790_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Madhya Pradesh
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b5256b391a7c4ae6977535b73fd6f591/index.m3u8
+#EXTINF:-1 tvg-id="DDManipur.in@SD" tvg-name="DDManipur" tvg-logo= "https://i.imgur.com/CvmIwPF.png"  group-title="Doordarshan",DD Manipur
 https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8
-#EXTINF:-1 tvg-id="DDMeghalaya.in@SD" tvg-name="DDManipur" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Meghalaya
+#EXTINF:-1 tvg-id="DDMeghalaya.in@SD" tvg-name="DDMeghalaya" tvg-logo= "https://i.imgur.com/ik83EbG.png"  group-title="Doordarshan",DD Meghalaya
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/index.m3u8
-#EXTINF:-1 tvg-id="DDNagaland.in@SD" tvg-name="DDNagaland" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Nagaland
+#EXTINF:-1 tvg-id="DDNagaland.in@SD" tvg-name="DDNagaland" tvg-logo= "https://i.imgur.com/HUL4aF6.png"  group-title="Doordarshan",DD Nagaland
 https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
-#EXTINF:-1 tvg-id="DDNational.in@HD" tvg-name="DDNational" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD National HD
+#EXTINF:-1 tvg-id="DDNational.in@HD" tvg-name="DDNational" tvg-logo= "https://dtil.tmsimg.com/assets/s158252_ld_h9_aa.png?lock=720x540"  group-title="Doordarshan",DD National HD
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
-#EXTINF:-1 tvg-id="DDNews.in@SD" tvg-name="DDNews" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD News
+#EXTINF:-1 tvg-id="DDNews.in@SD" tvg-name="DDNews" tvg-logo= "https://dtil.tmsimg.com/assets/s158254_ld_h15_aa.png?lock=720x54"  group-title="Doordarshan",DD News
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
-#EXTINF:-1 tvg-id="DDOdia.in@SD" tvg-name="DDOdia" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Odia
+#EXTINF:-1 tvg-id="DDOdia.in@SD" tvg-name="DDOdia" tvg-logo= "https://i.imgur.com/Rw61ile.png"  group-title="Doordarshan",DD Odia
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
-#EXTINF:-1 tvg-id="DDSahyadri.in@SD" tvg-name="DDSahyadri" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Sahyadri
+#EXTINF:-1 tvg-id="DDSahyadri.in@SD" tvg-name="DDSahyadri" tvg-logo= "https://dtil.tmsimg.com/assets/s142803_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Sahyadri
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
-#EXTINF:-1 tvg-id="DDSaptagiri.in@SD" tvg-name="DDSaptagiri" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Saptagiri
+#EXTINF:-1 tvg-id="DDSaptagiri.in@SD" tvg-name="DDSaptagiri" tvg-logo= "https://dtil.tmsimg.com/assets/s142804_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Saptagiri
 https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@SD" tvg-name="DDSports" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Sports
+#EXTINF:-1 tvg-id="DDSports.in@SD" tvg-name="DDSports" tvg-logo= "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png"  group-title="Doordarshan",DD Sports
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1 tvg-id="DDTripura.in@SD" tvg-name="DDTripura" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Tripura
+#EXTINF:-1 tvg-id="DDTripura.in@SD" tvg-name="DDTripura" tvg-logo= "https://i.imgur.com/ctlcdOw.png"  group-title="Doordarshan",DD Tripura
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index_3.m3u8
-#EXTINF:-1 tvg-id="DDUrdu.in@SD" tvg-name="DDUrdu" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Urdu
-https://cdn-4.pishow.tv/live/8/master.m3u8
-#EXTINF:-1 tvg-id="DDUttarPradesh.in@SD" tvg-name="DDUttarPradesh" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Uttar Pradesh
-https://cdn-1.pishow.tv/live/36/master.m3u8
-#EXTINF:-1 tvg-id="DDUttarakhand.in@SD" tvg-name="DDUttarakhand" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Uttarakhand
-https://cdn-1.pishow.tv/live/17/master.m3u8
-#EXTINF:-1 tvg-id="DDChandana.in@SD" tvg-name="DDUttarakhand" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Chandana (504p)
+#EXTINF:-1 tvg-id="DDUrdu.in@SD" tvg-name="DDUrdu" tvg-logo= "https://dtil.tmsimg.com/assets/s142808_ld_h9_aa.png?lock=720x540"  group-title="Doordarshan",DD Urdu
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
+#EXTINF:-1 tvg-id="DDUttarPradesh.in@SD" tvg-name="DDUttarPradesh" tvg-logo= "https://dtil.tmsimg.com/assets/s142809_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Uttar Pradesh
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/70d4f6874fa64032a685e3123520f07d/index.m3u8
+#EXTINF:-1 tvg-id="DDUttarakhand.in@SD" tvg-name="DDUttarakhand" tvg-logo= "https://dtil.tmsimg.com/assets/s142809_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Uttarakhand
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a70323c56ac647c2a8c8fc34e4c73912/index.m3u8
+#EXTINF:-1 tvg-id="DDChandana.in@SD" tvg-name="DDChandana" tvg-logo= "https://i.imgur.com/MaDlMtb.png"  group-title="Doordarshan",DD Chandana (504p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
-#EXTINF:-1 tvg-id="DDYadagiri.in@SD" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202404/662375b1d10f3-doordarshan-changes-it-logo-colour-to-saffron-204205998-16x9.jpg" group-title="Doordarshan",DD Yadagiri (504p)
+#EXTINF:-1 tvg-id="DDYadagiri.in@SD" tvg-logo= "https://dtil.tmsimg.com/assets/s142810_ld_h15_aa.png?lock=720x540"  group-title="Doordarshan",DD Yadagiri (504p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
 
 
