@@ -33,6 +33,8 @@ http://tv.cloudcdn.me:80/live.ts?channelId=43472&uid=13298&deviceMac=00:1A:79:31
 http://tv.cloudcdn.me:80/live.ts?channelId=43470&uid=13298&deviceMac=00:1A:79:31:34:0E
 #EXTINF:-1 tvg-id="Asianet Movies HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Asianet_Movies.png" group-title="Malayalam",Asianet Movies SD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="Asianet Cinema HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXZlg8jOgWvO0I7on0YDTnwGJ94iOVNqbem-b1ejqqsQ&s=10" group-title="Malayalam",Asianet Cinema SD
+https://p-tr1.planetcast.in/asianet/master.m3u8
 #EXTINF:-1 tvg-id="KairaliWe.in@SD" tvg-name="KairaliWe" tvg-logo="https://yt3.ggpht.com/r2F6NA3i4eUTGN8yY3dOUIEdUnQdDu11zDGiO1mDWyXk4H9uCBmpElaIdIb2a-BvJeOJE13r=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Malayalam", Kairali We
 # http://tv.cloudcdn.me:80/live.ts?channelId=43487&uid=13298&deviceMac=00:1A:79:31:34:0E
 # https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
