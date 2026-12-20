@@ -126,6 +126,9 @@ https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
 https://cdn.pishow.tv/ott/live/1469/master.m3u8
 #Local
 #EXTM3U
+
+#EXTINF:-1 tvg-id="WEONE" tvg-name-ml="Weone" tvg-logo="https://imgur.com/iZufxya" tvg-region="Unknown" group-title="Local",WeOne
+https://stream.logichost.in/WEONE/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Kerala today" tvg-name-ml="" tvg-logo="https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ" tvg-region="Unknown" group-title="Local",Kerala today
 https://live.skystream.in/live/krlatoday/index.m3u8
 #EXTINF:-1 tvg-id="wayanadvision" tvg-name-ml="" tvg-logo="https://wayanadvision.in/uploads/logos/logo_1784129096.png" tvg-region="Unknown" group-title="Local",Wayanadvision
