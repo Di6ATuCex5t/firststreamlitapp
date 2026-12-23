@@ -274,7 +274,7 @@ https://streams.tangotv.in/INDIATV/ORIGIN/index.m3u8
 
 #English News
 #EXTINF:-1 tvg-id="foxweather" tvg-logo="https://static.foxnews.com/static/orion/styles/img/fox-weather/og/og-fox-weather.png" group-title="English News",foxweather
-https://247wlive.foxweather.com/stream/index.m3u8&size=960x540
+https://247wlive.foxweather.com/stream/index.m3u8
 #EXTINF:-1 tvg-id="Al Arabiya News" tvg-logo="https://i.imgur.com/JyKBuhT.jpeg" group-title="English News",Al Arabiya News
 https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Presstv Iran" tvg-logo="https://www.presstv.co.uk/new/assets/square-logo.JPG" group-title="English News",Presstv Iran
